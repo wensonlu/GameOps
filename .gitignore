@@ -1,0 +1,25 @@
+.DS_Store
+
+# Runtime files
+.runtime/
+*.pid
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Go
+backend/bin/
+backend/tmp/
+*.test
+
+# IDE
+.idea/
+.vscode/
